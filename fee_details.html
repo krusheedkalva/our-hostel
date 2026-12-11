@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fee Details</title>
+</head>
+<body>
+    <h1>Hostel Fee Details</h1>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>ID</th>
+            <th>Hostel ID</th>
+            <th>Student Name</th>
+            <th>Room Number</th>
+            <th>Total Fee</th>
+            <th>Paid Amount</th>
+            <th>Payment Date</th>
+        </tr>
+
+        {% for fee in fees %}
+        <tr>
+            {% for value in fee %}
+            <td>{{ value }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </table>
+
+    <br>
+    <a href="/fees">Add Another Fee</a>
+    <br><br>
+    <a href="/">Back to Home</a>
+</body>
+</html>

@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hostel Management System</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 35px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 32px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            color: #172554;
+        }
+
+        .card p {
+            color: #475569;
+        }
+
+        .card a {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .card a:hover {
+            background: #1e40af;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>HOSTEL MANAGEMENT SYSTEM</h1>
+    <p>Manage Your Hostel Easily</p>
+    <p>Welcome to Our Hostel Portal</p>
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h2>Student Registration</h2>
+        <p>Register new hostel students.</p>
+        <a href="/register">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Student Details</h2>
+        <p>View registered student records.</p>
+        <a href="/students">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Room Management</h2>
+        <p>Manage hostel rooms and beds.</p>
+        <a href="/rooms">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Room Details</h2>
+        <p>View room information.</p>
+        <a href="/room_details">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Hostel Fee Management</h2>
+        <p>Manage hostel fee payments.</p>
+        <a href="/fees">Open</a>
+    </div>
+
+    <div class="card">
+        <h2>Fee Details</h2>
+        <p>View hostel fee records.</p>
+        <a href="/fee_details">Open</a>
+    </div>
+
+</div>
+
+<footer>
+    <p>Hostel Management System | Mini Project 2026</p>
+</footer>
+
+</body>
+</html>

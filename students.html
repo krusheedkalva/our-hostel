@@ -1,0 +1,41 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details</title>
+</head>
+<body>
+
+    <h1>Registered Students</h1>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>ID</th>
+            <th>Hostel ID</th>
+            <th>Student Name</th>
+            <th>Room Number</th>
+            <th>Room Type</th>
+            <th>Gender</th>
+            <th>Facilities</th>
+            <th>Joining Date</th>
+            <th>Leaving Date</th>
+            <th>Hostel Fee</th>
+            <th>Address</th>
+        </tr>
+
+        {% for student in students %}
+        <tr>
+            {% for value in student %}
+            <td>{{ value }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+
+    </table>
+
+    <br>
+    <a href="/">Back to Home</a>
+
+</body>
+</html>

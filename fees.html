@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hostel Fee Management</title>
+</head>
+<body>
+
+    <h1>Hostel Fee Management</h1>
+
+    <h2>Enter Student Fee Details</h2>
+
+    <form method="POST" action="/fees">
+
+        Hostel ID:
+        <input type="text" name="hostel_id" required>
+        <br><br>
+
+        Student Name:
+        <input type="text" name="student_name" required>
+        <br><br>
+
+        Room Number:
+        <input type="number" name="room_number" required>
+        <br><br>
+
+        Total Fee:
+        <input type="number" name="total_fee" required>
+        <br><br>
+
+        Paid Amount:
+        <input type="number" name="paid_amount" required>
+        <br><br>
+
+        Payment Date:
+        <input type="date" name="payment_date" required>
+        <br><br>
+
+        <button type="submit">Submit Fee</button>
+
+    </form>
+
+    <br>
+    <a href="/">Back to Home</a>
+
+</body>
+</html>
+

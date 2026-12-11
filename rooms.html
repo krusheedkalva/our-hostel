@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Room Management</title>
+</head>
+<body>
+
+    <h1>Hostel Room Management</h1>
+
+    <h2>Add New Room</h2>
+
+    <h3>{{ message }}</h3>
+
+    <form method="POST" action="/rooms">
+
+        Room Number:
+        <input type="number" name="room_number" required>
+        <br><br>
+
+        Room Type:
+        <select name="room_type" required>
+            <option value="Single">Single</option>
+            <option value="Double">Double</option>
+            <option value="Shared">Shared</option>
+        </select>
+        <br><br>
+
+        Room Capacity:
+        <input type="number" name="capacity" min="1" required>
+        <br><br>
+
+        <button type="submit">Add Room</button>
+
+    </form>
+
+    <hr>
+
+    <h2>Available Room Details</h2>
+
+    <table border="1" cellpadding="10">
+
+        <tr>
+            <th>Room Number</th>
+            <th>Room Type</th>
+            <th>Capacity</th>
+            <th>Occupied</th>
+        </tr>
+
+        {% for room in rooms %}
+        <tr>
+            <td>{{ room[0] }}</td>
+            <td>{{ room[1] }}</td>
+            <td>{{ room[2] }}</td>
+            <td>{{ room[3] }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+    <br>
+
+    <a href="/">Back to Home</a>
+
+</body>
+</html>
